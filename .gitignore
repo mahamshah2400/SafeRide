@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+saferide-env/
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.claude/
+
+# Large media files
+*.mov
+*.mp4
+*.pptx
+*.pdf
+
+# Log
+saferide_log.csv
